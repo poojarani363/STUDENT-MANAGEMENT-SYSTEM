@@ -1,1 +1,51 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Management System</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Student Management System</h1>
+      <p>Add, find, update, and remove student records.</p>
+    </header>
+
+    <section class="card">
+      <h2 id="form-title">Add a student</h2>
+      <form id="student-form">
+        <input id="student-id" placeholder="Student ID" required>
+        <input id="student-name" placeholder="Full name" required>
+        <input id="student-class" placeholder="Class or course" required>
+        <input id="student-marks" type="number" placeholder="Marks (0–100)"
+               min="0" max="100" required>
+        <button id="save-button" type="submit">Add student</button>
+        <button id="cancel-button" type="button" hidden>Cancel edit</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <div class="list-heading">
+        <h2>Students</h2>
+        <input id="search" type="search" placeholder="Search students">
+      </div>
+      <p id="empty-message">No students added yet.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th><th>Name</th><th>Class / Course</th>
+              <th>Marks</th><th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="student-list"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
